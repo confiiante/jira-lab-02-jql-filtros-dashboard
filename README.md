@@ -26,13 +26,13 @@ O laboratório também tem como objetivo criar um dashboard com gadgets para vis
 
 As consultas utilizadas durante o laboratório foram organizadas para demonstrar diferentes formas de pesquisa no Jira.
 
-Todos os itens do projeto, mais novos primeiro
+**Todos os itens do projeto, mais novos primeiro**
 project = Jira: Primeiro Projeto, Work Itens e Subtarefas ORDER BY created DESC
 
-Itens em aberto (base do filtro LAB - Abertos)
+**Itens em aberto (base do filtro Todos Chamados Abertos)**
 project = Jira: Primeiro Projeto, Work Itens e Subtarefas AND statusCategory != Done ORDER BY created DESC
 
-Itens da última semana por prioridade
+**Itens da última semana por prioridade**
 project = Jira: Primeiro Projeto, Work Itens e Subtarefas AND created >= -7d ORDER BY priority DESC, created ASC
 
 ## Evidências do laboratório
