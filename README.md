@@ -41,15 +41,15 @@ Os prints abaixo registram as principais etapas e configurações realizadas dur
 
 ### Busca 01 utilizando JQL
 
-![Consulta JQL 01](img/jqlfiltro1.png)
+![Consulta JQL 01](prints/jqlfiltro1.png)
 
 ### Busca 02 utilizando JQL
 
-![Consulta JQL 02](img/jqlfiltro2.png)
+![Consulta JQL 02](prints/jqlfiltro2.png)
 
 ### Busca 03 utilizando JQL
 
-![Consulta JQL 03](img/jqlfiltro3.png)
+![Consulta JQL 03](prints/jqlfiltro3.png)
 
 ### Filtro salvo
 
